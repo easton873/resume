@@ -1,0 +1,154 @@
+{
+  "name": "Easton Gibson",
+  "title": "Software Engineer",
+  "summary": "Passionate software engineer building high-performance systems. Experienced mentor and technical presenter.",
+  "links": [
+    {
+      "label": "eastongibson.com/portfolio",
+      "url": "https://www.eastongibson.com/portfolio/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/easton873"
+    }
+  ],
+  "experience": [
+    {
+      "org": "Smarty",
+      "place": "Orem, UT",
+      "role": "Software Engineer, US Products",
+      "dates": "Jan 2023 – Present",
+      "bullets": [
+        "Created, architected, and maintained products in the US address domain",
+        "Reduced runtime memory usage of the US Street API by 55% (40 GiB → 18 GiB)",
+        "Increased address matching throughput by 20% by improving the data handling process",
+        "Used concurrency, escape analysis, and code profiling to meet strict time and memory requirements, with near-zero heap allocations in the address matching algorithm",
+        "Principal developer on many projects",
+        "Trained several newly hired engineers on the core product",
+        "Developed tools that increased the team's productivity"
+      ]
+    },
+    {
+      "org": "Brigham Young University, Office of Digital Humanities",
+      "place": "Provo, UT",
+      "role": "Full Stack Developer",
+      "dates": "Apr 2021 – Aug 2022",
+      "bullets": [
+        "Helped build and deploy a help ticket system for the department's CSRs",
+        "Developed a foreign language exam that students can pay to take for college credit",
+        "Modified an existing REST API, adding and removing endpoints as necessary",
+        "Fixed bugs reported by users and found through testing"
+      ]
+    },
+    {
+      "org": "Brigham Young University, Department of Computer Science",
+      "place": "Provo, UT",
+      "role": "Head TA",
+      "dates": "Aug 2019 – Dec 2022",
+      "bullets": [
+        "Led a team of TAs to teach and grade consistently and fairly throughout the course",
+        "Taught and assisted students in learning and mastering course concepts",
+        "Upheld course integrity by verifying students did not plagiarize",
+        "Debugged student code in C++ and Python"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "US Street V2 Migration",
+      "context": "Smarty · Technical Lead",
+      "dates": "Jan 2024 – Oct 2026",
+      "bullets": [
+        "Led the migration of Smarty's address matching system to a new v2 system as technical lead, from design through completion",
+        "Doubled throughput (+100%) over the previous system",
+        "Guaranteed backwards compatibility for every feature that mattered, working closely with product management to determine which features were critical",
+        "Mentored and led a team of six developers throughout the project"
+      ]
+    },
+    {
+      "name": "Acceptance Testing Rewrite",
+      "context": "Smarty · Self-initiated",
+      "dates": "Late 2023 – Early 2024",
+      "bullets": [
+        "Co-led a self-initiated rewrite of the acceptance testing process with one other developer, alongside a full workload",
+        "Cut test runtime from 20 minutes to 4 minutes (5x faster) for 2.5 million records",
+        "Designed a generic architecture so a new service is added in one file instead of five scattered files",
+        "Standardized a mix of PSV, CSV, TXT, and JSON test data on a single JSONL format"
+      ]
+    },
+    {
+      "name": "FamilyBinds",
+      "context": "BYU Capstone",
+      "dates": "Fall 2021",
+      "bullets": [
+        "Used Java to design and develop a backend API that produces dynamically created books in PDF format",
+        "Worked under a time constraint to process and manipulate image files"
+      ]
+    },
+    {
+      "name": "Balderdash App",
+      "context": "Personal",
+      "dates": "Summer 2022",
+      "bullets": [
+        "Built a full stack TypeScript application hosting a server and using Socket.io to communicate between front and back ends",
+        "Architected using software patterns such as state, strategy, and observer"
+      ]
+    },
+    {
+      "name": "Multiplayer Trevor",
+      "context": "Personal",
+      "dates": "Summer 2021",
+      "bullets": [
+        "Designed and architected a JavaScript and Socket.io game that executes a series of actions from multiple concurrent players",
+        "Designed for easy addition of features (new enemies, new moves, etc.)",
+        "Built to handle a virtually unlimited number of users simply and effectively"
+      ]
+    }
+  ],
+  "education": {
+    "school": "Brigham Young University",
+    "graduated": "December 2022",
+    "lines": [
+      "BS in Computer Science, emphasis in Software Engineering",
+      "Minor in Math"
+    ]
+  },
+  "skills": {
+    "Programming Languages": [
+      "Go",
+      "Java",
+      "TypeScript",
+      "C++",
+      "Python",
+      "Clojure",
+      "Dart"
+    ],
+    "Human Languages": [
+      "English (Native)",
+      "Mandarin (Proficient)"
+    ],
+    "Technologies": [
+      "Linux / Windows / macOS",
+      "Git",
+      "SQL",
+      "NoSQL",
+      "Claude Code"
+    ],
+    "Soft Skills": [
+      "Ability to teach complicated concepts",
+      "Strong communication skills",
+      "Software engineering leadership experience",
+      "Many technical webinars and formal engineering presentations",
+      "Extensive mentoring experience"
+    ]
+  },
+  "hobbies": [
+    "Twenty One Pilots",
+    "Dune",
+    "Minecraft",
+    "Yu-Gi-Oh",
+    "TierThat YouTube channel",
+    "Socks",
+    "Marathons"
+  ]
+}
