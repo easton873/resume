@@ -24,4 +24,5 @@ A static resume site generated from data. There are no dependencies, no `package
 ## Deployment
 
 - `dist/` is committed to git, including the PDF. After changing content or CSS, rebuild and commit `dist/`.
+- `dist/index.html` and the PDF are generated. Never edit them by hand. Change `src/resume.json` or `src/modern.css`, run `node src/build.js`, and commit both outputs together so they stay in sync.
 - `.github/workflows/pages.yml` deploys to GitHub Pages on push to `main`. CI runs `node src/build.js` on ubuntu-latest with Node 20 and no Chrome step. Whether a PDF is regenerated there depends on `/usr/bin/google-chrome` being present on the runner. Treat the committed `dist/*.pdf` as the source of truth.
